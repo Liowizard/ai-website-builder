@@ -83,7 +83,7 @@ async def generate(request: PromptRequest):
     warning = ""
     if not html_code.lower().strip().endswith("</html>"):
         warning = (
-            "The generated HTML may be incomplete. "
+            "The generated HTML may be incomplete due to token limits. "
         )
 
     return {
